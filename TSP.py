@@ -40,7 +40,6 @@ def tsp_bruteforce(distances):
             
     return best_route, min_distance
 
-# Input 
 distances = [
     [0, 10, 15, 20],
     [10, 0, 35, 25],
